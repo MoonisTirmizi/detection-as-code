@@ -1,0 +1,16 @@
+title: Windows Security Log Cleared
+id: 3f8a2c1e-7b4d-4e9a-a6c5-1d2f9b8e4c70
+status: experimental
+description: Detects when the Windows Security event log is cleared, which an attacker may do to hide activity.
+author: Moonis Tirmizi
+date: 2026-12-16
+logsource:
+    product: windows
+    service: security
+detection:
+    selection:
+        EventID: 1102
+    condition: selection
+falsepositives:
+    - An administrator clearing the log during approved maintenance
+level: high
