@@ -1,0 +1,16 @@
+title: Windows User Account Created
+id: 9c4e7b21-5a3f-4d8b-b1e6-2f7a0c9d3e58
+status: experimental
+description: Detects creation of a new user account, which an attacker may use to keep access.
+author: Moonis Tirmizi
+date: 2026-12-16
+logsource:
+    product: windows
+    service: security
+detection:
+    selection:
+        EventID: 4720
+    condition: selection
+falsepositives:
+    - An administrator creating an account for a new employee
+level: medium
