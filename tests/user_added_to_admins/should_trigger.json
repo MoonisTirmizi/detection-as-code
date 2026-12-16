@@ -1,0 +1,7 @@
+{
+  "EventID": 4732,
+  "Channel": "Security",
+  "Computer": "LAB-PC01",
+  "TargetUserName": "Administrators",
+  "SubjectUserName": "testuser"
+}
