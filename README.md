@@ -1,1 +1,22 @@
-# detection-as-code
+# Detection-as-Code
+
+![Test detection rules](https://github.com/MoonisTirmizi/detection-as-code/actions/workflows/test.yml/badge.svg)
+
+Sigma detection rules for Windows security events, tested automatically with GitHub Actions.
+
+## Rules
+
+| Rule | Event ID | Level | Possible false alarm | How to investigate |
+|---|---|---|---|---|
+| Security log cleared | 1102 | High | Approved maintenance | Check who cleared it and whether it was planned |
+| User account created | 4720 | Medium | New employee setup | Confirm who created it and whether it was requested |
+
+## How testing works
+
+Each rule has one sample event that should trigger it and one that should not. On every push, `test.js` checks both, and the run fails if either result is wrong.
+
+## Limitations
+
+- The tester is a small script that supports only simple exact-match rules.
+- Sample events are made up.
+- The rules have not yet been tested in a live SIEM.
