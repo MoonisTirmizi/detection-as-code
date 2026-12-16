@@ -10,6 +10,9 @@ Sigma detection rules for Windows security events, tested automatically with Git
 |---|---|---|---|---|
 | Security log cleared | 1102 | High | Approved maintenance | Check who cleared it and whether it was planned |
 | User account created | 4720 | Medium | New employee setup | Confirm who created it and whether it was requested |
+| User added to Administrators | 4732 | High | Approved admin access | Check who was added, who added them and whether it was approved |
+| New service installed | 7045 | Medium | Software installs and updates | Check the service name, file path and who installed it |
+| Scheduled task created | 4698 | Medium | Updaters and maintenance tasks | Check what the task runs and who created it |
 
 ## How testing works
 
